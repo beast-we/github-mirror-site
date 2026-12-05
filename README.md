@@ -13,9 +13,15 @@
 7. 可选：防止举报滥用，进入 **域** → **Worker URL** → **禁用workers.dev的访问**
 
 ## 方法2部署到 ubuntu22 node.js
-1.安装好所需运行环境node.js 18+
-2.创建运行目录，导入Cloudflare Workers目录里的worker.js和nodejs里的ghmirror.sh
-3.执行脚本 ./setup.sh
+1. 安装好所需运行环境node.js 18+
+2. 创建运行目录，导入Cloudflare Workers目录里的worker.js和nodejs里的ghmirror.sh
+3. 执行脚本 ./setup.sh
+4. 配置方向代理脚本默认监听8443端口
+5. 日常运维
+6. 查看实时日志 sudo journalctl -u gh-mirror -f
+7. 重启服务 sudo systemctl restart gh-mirror
+8. 停止服务 sudo systemctl stop gh-mirror
+9. 查看服务状态 sudo systemctl status gh-mirror
 
 
 
