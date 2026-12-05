@@ -13,7 +13,9 @@
 7. 可选：防止举报滥用，进入 **域** → **Worker URL** → **禁用workers.dev的访问**
 
 ## 方法2部署到 ubuntu22 node.js
-
+1.安装好所需运行环境node.js 18+
+2.创建运行目录，导入Cloudflare Workers目录里的worker.js和nodejs里的ghmirror.sh
+3.执行脚本 ./setup.sh
 
 
 
